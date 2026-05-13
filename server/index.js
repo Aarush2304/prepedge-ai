@@ -35,11 +35,11 @@ connectDB()
     .catch((error) => console.error("Database connection failed:", error));
     
 // Initializing Firebase Admin SDK
-const serviceAccount = JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT);
+// const serviceAccount = JSON.parse(process.env.FIREBASE_SERVICE_ACCOUNT);
 
-admin.initializeApp({
-  credential: admin.credential.cert(serviceAccount)
-});
+// admin.initializeApp({
+//   credential: admin.credential.cert(serviceAccount)
+// });
 
 // Routing
 import authRoutes from "./routes/authRoutes.js";

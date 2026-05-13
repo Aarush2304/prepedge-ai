@@ -45,8 +45,8 @@ router.post(
 				focusAt,
 			} = req.body;
 			const firebaseUID = req.firebaseUser?.uid;
-			const user = await User.findOne({ firebase_user_id: firebaseUID });
-			if (!user) return res.status(404).json({ error: "User not found" });
+			 const user = await User.findOne({ firebase_user_id: firebaseUID });
+			 if (!user) return res.status(404).json({ error: "User not found" });
 
 			let resume_link = null;
 			let resume_text = null;
@@ -116,7 +116,7 @@ router.post(
 			}
 
 			const interview = new Interview({
-				user_id: user._id,
+				user_id:user._id,
 				interview_name: interviewName,
 				num_of_questions: numOfQuestions,
 				interview_type: interviewType.toLowerCase(),
@@ -136,7 +136,11 @@ router.post(
 				interview,
 			});
 		} catch (err) {
-			res.status(500).json({ error: "Failed to set up interview" });
+			console.error("FULL ERROR:", err);
+		
+			res.status(500).json({
+				error: err.message,
+			});
 		}
 	}
 );

@@ -1,7 +1,7 @@
 import mongoose from "mongoose";
 const reportSchema = new mongoose.Schema({
   interviewId: { type: mongoose.Schema.Types.ObjectId, ref: "Interview", required: true },
-  userId: { type: String, required: true },
+  userId: { type: String, required: false },
   answers: [
     {
       question: String,

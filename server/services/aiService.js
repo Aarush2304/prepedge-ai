@@ -1,7 +1,7 @@
 import { InferenceClient } from "@huggingface/inference";
 
 if (!process.env.HUGGING_FACE_API_KEY) {
-  throw new Error("Missing Hugging Face API Key in environment");
+  // throw new Error("Missing Hugging Face API Key in environment");
 }
 const hf = new InferenceClient(process.env.HUGGING_FACE_API_KEY);
 
@@ -29,7 +29,7 @@ If any category is missing, simply write "Not mentioned".
 
   try {
     const res = await hf.chatCompletion({
-      model: "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      model: "meta-llama/Llama-3.1-8B-Instruct",
       messages: [{ role: "user", content: prompt }],
       max_tokens: 800,
     });
@@ -110,7 +110,7 @@ Ensure that:
 
   try {
     const response = await hf.chatCompletion({
-      model: "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      model: "meta-llama/Llama-3.1-8B-Instruct",
       messages: [{ role: "user", content: prompt }],
       max_tokens: 2000,
     });
@@ -186,7 +186,7 @@ Example:
 
   try {
     const response = await hf.chatCompletion({
-      model: "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      model: "meta-llama/Llama-3.1-8B-Instruct",
       messages: [{ role: "user", content: prompt }],
       max_tokens: 250,
     });
@@ -232,7 +232,7 @@ ${feedbackText}
 
   try {
     const response = await hf.chatCompletion({
-      model: "mistralai/Mixtral-8x7B-Instruct-v0.1",
+      model: "meta-llama/Llama-3.1-8B-Instruct",
       messages: [{ role: "user", content: prompt }],
       max_tokens: 500,
     });
