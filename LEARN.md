@@ -146,9 +146,8 @@ Before contributing, please read and follow our [Code of Conduct](CODE_OF_CONDUC
 
 
 ## Maintainers
-  [Abhinav Mishra](https://github.com/CoderUzumaki) – Project Admin  
-  [Huda Naaz](https://github.com/hudazaan) - Project Mentor  
-  [R Pavan Sarvesh](https://github.com/pavansarvesh) - Project Mentor    
+  Aarush Jha – Project Admin  
+     
 
 ## Inspiration
 
